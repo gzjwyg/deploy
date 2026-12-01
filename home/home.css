@@ -96,3 +96,8 @@ footer a { color: var(--soft); }
 @media (prefers-reduced-motion: no-preference) {
   .door { transition: background-color 200ms ease-out; }
 }
+
+/* A door that is not open yet: no link, so no hover; the label takes the link's place. */
+.door.soon:hover { background: var(--card); }
+.door.soon svg { color: var(--soft); }
+.door .soon { font-weight: 600; color: var(--soft); }
