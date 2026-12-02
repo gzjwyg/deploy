@@ -1,10 +1,10 @@
 {
   "images": {
-    "shared-account": "ghcr.io/gzjwyg/shared-account@sha256:801f4c98497ca2518fbbf35947127be0da05f0c17ba792e0270af650af4bb466",
-    "rat-webs": "ghcr.io/gzjwyg/rat-webs@sha256:bfb7479b021b3f8b89527633b397e386aeee39ef6c3598aab24e18073a6f0452",
-    "nobody": "ghcr.io/gzjwyg/nobody@sha256:df64104b5fbd32e1ef39871230f4de539304d733dec5c3c07fbe115f8be5db29",
+    "shared-account": "ghcr.io/gzjwyg/shared-account@sha256:2649fa992da657f0a0a0ca4a350f2dea3b1fe4d2ce7d0a96d8ff49504db885cd",
+    "rat-webs": "ghcr.io/gzjwyg/rat-webs@sha256:fef270b4946e01119b03588ca4987ef77b0783a3d90bf17e7c96f7e2df2792ee",
+    "nobody": "ghcr.io/gzjwyg/nobody@sha256:295d03e390dd94dd8d9127e89ea8f11c46bae1d280e0819bd8e81c239a6265b1",
     "articledb": "ghcr.io/gzjwyg/articledb@sha256:fd9203e5a368c2565b6a1a1598ddaa2f06bfd3f3ab4412d0f30f51d52f9da0eb"
   },
   "checks": "basic",
-  "run": "first deployment: all code reviewed by 20 Nov, incl. the GPT-day fixes"
+  "run": "first deployment without sign-in: the Library open, Nobody opening soon (2 Dec)"
 }
