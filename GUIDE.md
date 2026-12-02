@@ -86,8 +86,10 @@ Same page, **Fine-grained tokens** → **Generate new token**.
 ### 2.5 Have these ready
 
 - The QQ mailbox that sends sign-in codes and its **authorisation code** (授权码), as in
-  shared-account `deploy/README.md` § 2. You can skip it during the install and add it later,
-  but then nobody can sign in.
+  shared-account `deploy/README.md` § 2. **For the first deployment (without sign-in, 2 Dec),
+  skip it: press Enter when the installer asks.** Until it is added, nobody can sign in (the
+  sites show nothing that needs it) and the server cannot email you alerts (disk full, errors,
+  old backups). Deployment results still appear on the report issue.
 - A name and a password (12 to 72 characters) for the Library's administrator page.
 - The email address where the server should send alerts (disk full, errors, old backups).
 
